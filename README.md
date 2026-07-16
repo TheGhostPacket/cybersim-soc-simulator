@@ -301,7 +301,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 Created by **TheGhostPacket** - Aspiring Cybersecurity Analyst & Full-Stack Developer
 
 - 🌐 **Portfolio**: [theghostpacket.github.io](https://theghostpacket.github.io)
-- 💼 **LinkedIn**: [Nhyira Yanney](https://www.linkedin.com/in/nhyira-yanney-b19898178)
 - 📧 **Email**: contact@theghostpacket.com
 - 🐙 **GitHub**: [@TheGhostPacket](https://github.com/TheGhostPacket)
 
